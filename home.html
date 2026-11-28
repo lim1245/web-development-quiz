@@ -1,0 +1,259 @@
+!DOCTYPE html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home.html</title>
+    <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #d9ead3;
+      color: #2c3e2d;
+      padding: 16px;
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      border: 2px solid #4a6b4c;
+      background-color: #e2f2de;
+    }
+    .top-header {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      border-bottom: 2px solid #4a6b4c;
+    }
+
+    .brand-box {
+      padding: 18px;
+      text-align: center;
+      border-right: 2px solid #4a6b4c;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .title-box {
+      padding: 18px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .tag-label {
+      font-size: 0.85rem;
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
+    nav {
+      padding: 14px 18px;
+      text-align: center;
+      border-bottom: 2px solid #4a6b4c;
+    }
+
+    nav a {
+      color: #2c3e2d;
+      margin: 0 8px;
+      text-decoration: underline;
+    }
+
+    /* 3-Column Body (Left Aside | Center Column | Right Aside) */
+    .layout-columns {
+      display: grid;
+      grid-template-columns: 220px 1fr 220px;
+      border-bottom: 2px solid #4a6b4c;
+    }
+
+    aside {
+      padding: 20px 16px;
+    }
+
+    .aside-left {
+      border-right: 2px solid #4a6b4c;
+    }
+
+    .aside-right {
+      border-left: 2px solid #4a6b4c;
+    }
+
+    aside h2,
+    article h2,
+    section h2 {
+      font-size: 1.1rem;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    aside ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+
+    aside li {
+      margin-bottom: 6px;
+    }
+
+    /* Center column with stacked article & sections */
+    .center-column {
+      display: flex;
+      flex-direction: column;
+    }
+
+    article,
+    section {
+      padding: 18px 20px;
+      border-bottom: 2px solid #4a6b4c;
+    }
+
+    section:last-child {
+      border-bottom: none;
+    }
+
+    .center-desc {
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    section ol {
+      padding-left: 22px;
+      margin-top: 8px;
+      font-size: 0.92rem;
+    }
+
+    section li {
+      margin-bottom: 4px;
+    }
+
+    /* 3-Column Footer matching the page body */
+    footer {
+      display: grid;
+      grid-template-columns: 220px 1fr 220px;
+      text-align: center;
+    }
+
+    .footer-col {
+      padding: 14px 16px;
+    }
+
+    .footer-col:nth-child(1) {
+      border-right: 2px solid #4a6b4c;
+    }
+
+    .footer-col:nth-child(3) {
+      border-left: 2px solid #4a6b4c;
+    }
+
+    /* Responsive stacking on smaller screens */
+    @media (max-width: 768px) {
+      .top-header,
+      .layout-columns,
+      footer {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-box,
+      .aside-left,
+      .footer-col:nth-child(1) {
+        border-right: none;
+        border-bottom: 2px solid #4a6b4c;
+      }
+
+      .aside-right,
+      .footer-col:nth-child(3) {
+        border-left: none;
+        border-top: 2px solid #4a6b4c;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="top-header">
+      <div class="brand-box">
+        <span class="tag-label">&lt;header&gt;</span>
+        <strong>WDS</strong>
+      </div>
+      <div class="title-box">
+        <h1>Web Design Studio</h1>
+        <p>A sample home page laid out in semantic regions.</p>
+      </div>
+    </header>
+
+    <nav aria-label="Primary">
+      <div class="tag-label">&lt;nav&gt;</div>
+      <a href="#home">Home</a>
+      <a href="#structure">Structure</a>
+      <a href="#index">Index</a>
+    </nav>
+[11/28/2026 10:27 AM] Ly Soklim: <div class="layout-columns">
+      <aside class="aside-left">
+        <div class="tag-label" style="text-align: center;">&lt;aside&gt;</div>
+        <h2>Notes</h2>
+        <ul>
+          <li>Header on top</li>
+          <li>Main in the center</li>
+          <li>Aside on each side</li>
+        </ul>
+      </aside>
+
+      <main class="center-column">
+        <article>
+          <div class="tag-label" style="text-align: center;">&lt;article&gt;</div>
+          <h2>Page outline</h2>
+          <p class="center-desc">
+            The center column holds the main content, divided into three equal regions.
+          </p>
+        </article>
+
+        <section>
+          <div class="tag-label" style="text-align: center;">&lt;section&gt;</div>
+          <h2>Practice</h2>
+          <ol>
+            <li>Mark the header and the nav first.</li>
+            <li>Stack the article and sections in main.</li>
+            <li>Place an aside on each side.</li>
+          </ol>
+        </section>
+
+        <section>
+          <div class="tag-label" style="text-align: center;">&lt;section&gt;</div>
+          <h2>Check</h2>
+          <p class="center-desc">
+            The footer repeats the same three columns as the page body.
+          </p>
+        </section>
+      </main>
+
+      <aside class="aside-right">
+        <div class="tag-label" style="text-align: center;">&lt;aside&gt;</div>
+        <h2>Open next</h2>
+        <ul>
+          <li><a href="#structure">Structure</a></li>
+          <li><a href="#index">Index</a></li>
+          <li><a href="#styled-page">Styled page</a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <footer>
+      <div class="footer-col">
+        <div class="tag-label">&lt;footer&gt;</div>
+        <div>Studio</div>
+      </div>
+      <div class="footer-col" style="display: flex; align-items: center; justify-content: center;">
+        Web Design Studio
+      </div>
+      <div class="footer-col" style="display: flex; align-items: center; justify-content: center;">
+        Semantic layout
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
